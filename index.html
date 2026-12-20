@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17251d">
+<title>Amboseli Serena Dining | Safari Dining Experience</title>
+<meta name="description" content="Discover dining experiences at Amboseli Serena Safari Lodge, from the main restaurant to bush dining under the African sky.">
+<style>
+:root {
+  --dark:#17251d;
+  --green:#344b38;
+  --gold:#c5a16a;
+  --cream:#f6f1e7;
+  --white:#fff;
+  --text:#333a32;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Georgia,'Times New Roman',serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.7;
+}
+a{text-decoration:none;color:inherit}
+header{
+  background:var(--dark);
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.brand{font-size:21px;letter-spacing:2px}
+.brand small{
+  display:block;
+  color:var(--gold);
+  font-family:Arial,sans-serif;
+  font-size:9px;
+  letter-spacing:4px;
+}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{
+  font-family:Arial,sans-serif;
+  font-size:12px;
+  text-transform:uppercase;
+}
+nav a:hover{color:var(--gold)}
+.hero{
+  min-height:590px;
+  display:flex;
+  align-items:center;
+  padding:80px 9%;
+  color:white;
+  background:
+  linear-gradient(90deg,rgba(13,25,17,.82),rgba(13,25,17,.18)),
+  url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1800&q=85')
+  center/cover;
+}
+.hero-content{max-width:650px}
+.eyebrow{
+  color:#e5c48e;
+  letter-spacing:4px;
+  text-transform:uppercase;
+  font:12px Arial,sans-serif;
+  margin-bottom:20px;
+}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.08;margin-bottom:22px}
+.hero p{font-size:18px;max-width:530px;margin-bottom:30px}
+.btn{
+  display:inline-block;
+  padding:14px 25px;
+  background:var(--gold);
+  color:#17251d;
+  font:12px Arial,sans-serif;
+  font-weight:bold;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  border:1px solid var(--gold);
+}
+.btn:hover{background:transparent;color:white}
+.btn-outline{background:transparent;color:white;margin-left:10px}
+section{padding:85px 8%}
+.section-heading{text-align:center;max-width:720px;margin:0 auto 45px}
+.section-heading span{
+  color:#a47e49;
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font:11px Arial,sans-serif;
+}
+.section-heading h2{font-size:38px;color:var(--dark);margin:10px 0}
+.section-heading p{font-size:16px}
+.intro{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+.intro img{
+  width:100%;height:390px;object-fit:cover;
+}
+.intro h2{font-size:38px;color:var(--dark);line-height:1.2;margin-bottom:20px}
+.intro p{margin-bottom:16px}
+.experiences{background:#e9e3d7}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+.card{background:white;box-shadow:0 5px 20px #0000000c}
+.card img{width:100%;height:230px;object-fit:cover}
+.card-content{padding:24px}
+.card h3{font-size:23px;color:var(--dark);margin-bottom:10px}
+.card p{font-size:14px}
+.menu-area{background:var(--dark);color:white}
+.menu-area .section-heading h2{color:white}
+.menu-area .section-heading p{color:#dedbd2}
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+  max-width:900px;
+  margin:auto;
+}
+.menu-item{
+  border-bottom:1px solid #ffffff35;
+  padding:20px 5px;
+}
+.menu-item h3{color:#e2bd83;font-size:22px;margin-bottom:5px}
+.menu-item p{font-size:14px;color:#e1e1d9}
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+.gallery img{
+  width:100%;
+  height:245px;
+  object-fit:cover;
+}
+.gallery img:first-child{grid-column:span 2}
+.hours{
+  background:#e9e3d7;
+  text-align:center;
+}
+.hours-box{
+  max-width:650px;
+  margin:auto;
+  background:white;
+  padding:35px;
+}
+.hours-box h3{font-size:25px;color:var(--dark);margin-bottom:18px}
+.hour-row{
+  display:flex;
+  justify-content:space-between;
+  border-bottom:1px solid #ddd;
+  padding:12px 0;
+  font-size:14px;
+}
+.contact{
+  background:
+  linear-gradient(#17251de8,#17251de8),
+  url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=80')
+  center/cover;
+  color:white;
+  text-align:center;
+}
+.contact h2{font-size:39px;margin-bottom:15px}
+.contact p{max-width:650px;margin:0 auto 25px}
+.contact .btn{margin:5px}
+footer{
+  background:#101a14;
+  color:#d6d6cf;
+  text-align:center;
+  padding:35px 8%;
+  font:12px Arial,sans-serif;
+}
+footer strong{color:#e0bc82}
+footer p{margin:8px 0}
+.disclaimer{
+  max-width:800px;
+  margin:18px auto 0;
+  color:#aeb8ae;
+  font-size:10px;
+}
+@media(max-width:800px){
+  header{justify-content:center;text-align:center}
+  nav{justify-content:center;gap:14px}
+  .hero{min-height:520px;padding:65px 7%}
+  .intro{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .menu-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery img:first-child{grid-column:span 2}
+  section{padding:65px 6%}
+}
+@media(max-width:480px){
+  .hero h1{font-size:43px}
+  .hero p{font-size:16px}
+  .btn{display:block;text-align:center;margin:10px 0}
+  .gallery img{height:170px}
+  .hour-row{font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#home">
+    AMBOSELI SERENA
+    <small>DINING EXPERIENCE</small>
+  </a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#story">Our Story</a>
+    <a href="#experiences">Dining</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">A taste of Amboseli</div>
+    <h1>Where African Flavour Meets the Wild</h1>
+    <p>
+      Discover memorable dining inspired by the flavours,
+      landscapes and hospitality of Kenya.
+    </p>
+    <a href="#experiences" class="btn">Explore Dining</a>
+    <a href="#contact" class="btn btn-outline">Make an Enquiry</a>
+  </div>
+</section>
+
+<section id="story">
+  <div class="intro">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85"
+         alt="Elegant dining table">
+    <div>
+      <div class="eyebrow">The dining experience</div>
+      <h2>A Journey of Taste and Tradition</h2>
+      <p>
+        Dining at Amboseli Serena Safari Lodge brings together
+        Kenyan culinary inspiration, international flavours
+        and the atmosphere of the African wilderness.
+      </p>
+      <p>
+        From relaxed meals in the main restaurant to special
+        outdoor dining experiences, every occasion offers
+        something memorable.
+      </p>
+      <a href="#experiences" class="btn">Discover More</a>
+    </div>
+  </div>
+</section>
+
+<section class="experiences" id="experiences">
+  <div class="section-heading">
+    <span>Discover our dining</span>
+    <h2>Experiences to Remember</h2>
+    <p>Explore the different dining experiences described by the lodge.</p>
+  </div>
+
+  <div class="cards">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85"
+           alt="Restaurant dining area">
+      <div class="card-content">
+        <h3>Main Restaurant</h3>
+        <p>
+          Enjoy buffet-style breakfast and lunch, followed by
+          dinner with international and Kenyan-inspired choices.
+        </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=85"
+           alt="Outdoor dining setting">
+      <div class="card-content">
+        <h3>Bush Dining</h3>
+        <p>
+          Discover a special outdoor dining experience under
+          the African night sky, arranged through the lodge.
+        </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=85"
+           alt="Evening drinks">
+      <div class="card-content">
+        <h3>Terrace & Lounge</h3>
+        <p>
+          Unwind with refreshments and enjoy the atmosphere
+          of the adjoining lounge and terrace.
+        </p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="menu-area" id="menu">
+  <div class="section-heading">
+    <span>A celebration of flavour</span>
+    <h2>Explore the Menu</h2>
+    <p>
+      A sample presentation of dining categories.
+      Please confirm current dishes and availability with the lodge.
+    </p>
+  </div>
+
+  <div class="menu-grid">
+    <div class="menu-item">
+      <h3>Breakfast</h3>
+      <p>Full English and continental breakfast selections.</p>
+    </div>
+    <div class="menu-item">
+      <h3>Lunch</h3>
+      <p>Buffet selections with meat, fish and vegetarian choices.</p>
+    </div>
+    <div class="menu-item">
+      <h3>Dinner</h3>
+      <p>Table d'hôte dining with vegetarian options.</p>
+    </div>
+    <div class="menu-item">
+      <h3>Kenyan Flavours</h3>
+      <p>Discover local favourites and themed dining selections.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="section-heading">
+    <span>Visual stories</span>
+    <h2>A Taste of the Atmosphere</h2>
+    <p>Illustrative photographs for this website demonstration.</p>
+  </div>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Restaurant table">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=85" alt="Dining room">
+    <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=85" alt="Outdoor restaurant">
+    <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=800&q=85" alt="Drinks">
+    <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=85" alt="Food presentation">
+  </div>
+</section>
+
+<section class="hours">
+  <div class="section-heading">
+    <span>Plan your visit</span>
+    <h2>Restaurant Hours</h2>
+    <p>Published main restaurant service hours.</p>
+  </div>
+  <div class="hours-box">
+    <h3>Main Restaurant</h3>
+    <div class="hour-row">
+      <strong>Breakfast</strong><span>6:00 AM – 9:00 AM</span>
+    </div>
+    <div class="hour-row">
+      <strong>Lunch</strong><span>12:00 PM – 2:30 PM</span>
+    </div>
+    <div class="hour-row">
+      <strong>Dinner</strong><span>7:00 PM – 9:00 PM</span>
+    </div>
+    <p style="font-size:12px;margin-top:18px">
+      Hours may change. Please confirm before visiting.
+    </p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="eyebrow">Your table awaits</div>
+  <h2>Make Your Dining Enquiry</h2>
+  <p>
+    Planning a meal or a special dining occasion?
+    Contact the lodge directly to enquire about reservations,
+    availability and current arrangements.
+  </p>
+  <a class="btn" href="mailto:reception.amboseli@serenahotels.com?subject=Dining%20Enquiry">
+    Email the Lodge
+  </a>
+  <a class="btn btn-outline" href="https://www.serenahotels.com/amboseli" target="_blank" rel="noopener">
+    Official Lodge Website
+  </a>
+</section>
+</main>
+
+<footer>
+  <strong>AMBOSELI SERENA DINING</strong>
+  <p>Amboseli National Park · Kenya</p>
+  <p>Website concept designed by Jacob P</p>
+  <div class="disclaimer">
+    Independent demonstration website concept. Not an official
+    Serena Hotels website. All branding, content and photography
+    must be approved by the property before any official or
+    commercial use. Illustrative images are not verified property photographs.
+  </div>
+</footer>
+
+</body>
+</html>
